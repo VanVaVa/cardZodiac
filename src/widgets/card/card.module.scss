@@ -1,0 +1,15 @@
+.wrapper {
+  margin-top: 150px;
+  width: 600px;
+  aspect-ratio: 3/2;
+  background-color: #7d59ca;
+  border-radius: 40px;
+  perspective: 1200px;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.288) 1%,
+    transparent 50%
+  );
+  background-size: 1100px 1100px;
+  background-repeat: no-repeat;
+  transition: background-position 0.2s;
+}
